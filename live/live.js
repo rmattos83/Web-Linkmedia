@@ -1,0 +1,38 @@
+(function(){
+var $=function(s,c){return (c||document).querySelector(s)},$$=function(s,c){return [].slice.call((c||document).querySelectorAll(s))};
+var ZAP='5511995106127',calmo=matchMedia('(prefers-reduced-motion:reduce)').matches;
+function zap(t){var a=document.createElement('a');a.href='https://wa.me/'+ZAP+'?text='+encodeURIComponent(t);a.target='_blank';a.rel='noopener';document.body.appendChild(a);a.click();a.remove()}
+var nav=$('.nav');function rol(){nav.classList.toggle('on',scrollY>30)}addEventListener('scroll',rol,{passive:true});rol();
+var mb=$('.mb');mb.onclick=function(){var a=nav.classList.toggle('ab');mb.setAttribute('aria-expanded',a);document.body.style.overflow=a?'hidden':''};
+$$('.nav a').forEach(function(a){a.addEventListener('click',function(){nav.classList.remove('ab');mb.setAttribute('aria-expanded',false);document.body.style.overflow=''})});
+if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('v');io.unobserve(e.target)}})},{rootMargin:'0px 0px -60px'});$$('.rv').forEach(function(e){io.observe(e)})}else $$('.rv').forEach(function(e){e.classList.add('v')});
+/* anel 3D */
+var an=$('.anel');if(an){var ts=$$('.tela',an),R=Math.round(ts.length*146*1.2/6.283);ts.forEach(function(t,i){t.style.transform='rotateY('+i*360/ts.length+'deg) translateZ('+R+'px)'})}
+/* corações e luzes subindo */
+$$('canvas.fx').forEach(function(c){if(calmo)return;var x=c.getContext('2d'),W,H,P=[],viu=true,cor=['#00D9E8','#087BFF','#9B5CFF','#F000A8'];
+ function med(){W=c.width=c.clientWidth;H=c.height=c.clientHeight}med();addEventListener('resize',med);
+ function novo(y){return{x:Math.random()*W,y:y==null?H+20:y,r:4+Math.random()*11,v:.35+Math.random()*1.1,f:Math.random()*6,k:cor[Math.random()*4|0],h:Math.random()<.45}}
+ for(var i=0;i<(W<700?22:48);i++)P.push(novo(Math.random()*H));
+ function cora(r){x.beginPath();x.moveTo(0,r*.9);x.bezierCurveTo(-r*1.6,-r*.2,-r*.8,-r*1.3,0,-r*.45);x.bezierCurveTo(r*.8,-r*1.3,r*1.6,-r*.2,0,r*.9)}
+ new IntersectionObserver(function(e){viu=e[0].isIntersecting;if(viu)requestAnimationFrame(q)}).observe(c);var on=false;
+ function q(){if(on)return;on=true;requestAnimationFrame(function d(){if(!viu){on=false;return}x.clearRect(0,0,W,H);P.forEach(function(p,i){p.y-=p.v;p.f+=.02;var a=Math.min(1,p.y/H*1.6);if(p.y<-20)P[i]=novo();x.save();x.translate(p.x+Math.sin(p.f)*16,p.y);x.globalAlpha=Math.max(0,a)*.85;x.shadowBlur=16;x.shadowColor=p.k;if(p.h){x.strokeStyle='#fff';x.lineWidth=1.6;cora(p.r);x.stroke();x.strokeStyle=p.k;x.globalAlpha*=.6;x.lineWidth=4;x.stroke()}else{x.fillStyle=p.k;x.fillRect(0,0,2,p.r*2.4)}x.restore()});requestAnimationFrame(d)})}
+});
+/* contadores */
+$$('[data-n]').forEach(function(e){if(calmo)return;var n=+e.dataset.n,s=e.dataset.s||'',f=e.textContent;new IntersectionObserver(function(z,o){if(!z[0].isIntersecting)return;o.disconnect();var t0=performance.now();(function g(t){var k=Math.min(1,(t-t0)/1300);k=1-Math.pow(1-k,3);e.textContent=k<1?Math.round(n*k).toLocaleString('pt-BR')+s:f;if(k<1)requestAnimationFrame(g)})(t0)}).observe(e)});
+/* requisitos */
+var ck=$('.check');if(ck){var up=function(){var t=$$('input',ck),n=t.filter(function(i){return i.checked}).length;$('.barra i').style.width=n/t.length*100+'%';$('#res').textContent=n===t.length?'Tudo certo por aqui. Pode se candidatar: a confirmação final é do TikTok.':n?n+' de '+t.length+' marcados. Falta algum? Chama a gente e vemos juntos.':'Marque o que já vale para você.'};ck.addEventListener('change',up);up()}
+/* formulários → WhatsApp */
+var mundos=[];$$('button.mundo').forEach(function(b){b.onclick=function(){var on=b.getAttribute('aria-pressed')!=='true';b.setAttribute('aria-pressed',on);mundos=$$('button.mundo[aria-pressed=true]').map(function(z){return z.dataset.m});pinta()}});
+var sel=[];function pinta(){var e=$('#esc');if(!e)return;var t=[];if(sel.length)t.push('Creators: '+sel.map(function(s){return '@'+s}).join(', '));if(mundos.length)t.push('Formatos: '+mundos.join(', '));e.textContent=t.length?t.join(' · '):'Nada escolhido ainda. Sem problema: a gente sugere.'}
+$$('form[data-zap]').forEach(function(f){f.noValidate=true;f.onsubmit=function(ev){ev.preventDefault();var er=$('.erro',f),falta=$$('[required]',f).filter(function(i){return !i.value.trim()});$$('[required]',f).forEach(function(i){i.setAttribute('aria-invalid',!i.value.trim())});if(falta.length){er.textContent='Preencha: '+falta.map(function(i){return i.dataset.r}).join(', ')+'.';falta[0].focus();return}er.textContent='';
+ var l=[f.dataset.zap];$$('[name]',f).forEach(function(i){if(i.value.trim())l.push(i.dataset.r+': '+i.value.trim())});if($('#esc',f)){if(sel.length)l.push('Creators de interesse: '+sel.map(function(s){return '@'+s}).join(', '));if(mundos.length)l.push('Formatos de interesse: '+mundos.join(', '))}zap(l.join('\n'))}});
+/* casting (só existe quando casting.js traz creators) */
+var C=window.CASTING||[],G=$('#elenco');function k(n){return n>=10000?(n/1000).toFixed(n>=1e5?0:1).replace('.0','').replace('.',',')+' mil':n.toLocaleString('pt-BR')}
+var NC={b:'Batalhas',g:'Games',m:'Música',p:'Personagens',v:'Arte e vendas',c:'Conversa'},CO={b:'#00D9E8',g:'#00D9E8',m:'#F000A8',p:'#087BFF',v:'#F000A8',c:'#792BFF'};
+function foto(i){return 'background-image:url(img/fotos.jpg);background-size:1000% 800%;background-position:'+(i%10)/9*100+'% '+Math.floor(i/10)/7*100+'%'}
+if(G&&C.length){var cat='',ord='p',q='',lim=12;var des=function(){var L=C.filter(function(c){return(!cat||c.c.indexOf(cat)>=0)&&(!q||(c.n+c.u).toLowerCase().indexOf(q)>=0)}).sort(function(a,b){return b[ord]-a[ord]});$('#qt').textContent=L.length+(L.length===1?' creator':' creators');
+ G.innerHTML=L.slice(0,lim).map(function(c){var s=sel.indexOf(c.u)>=0;return '<article class="cr" style="--n:'+CO[c.c[0]]+'"><a class="ft" href="https://www.tiktok.com/@'+c.u+'" target="_blank" rel="noopener" aria-label="Perfil de '+c.n+' no TikTok"><i style="'+foto(c.i)+'"></i><em>'+NC[c.c[0]]+'</em></a><div class="tx"><h3>'+c.n+'<small>@'+c.u+'</small></h3><dl><div><dt>assistiram</dt><dd>'+(c.p?k(c.p):'–')+'</dd></div><div><dt>no ar</dt><dd>'+(c.h?c.h+' h':'–')+'</dd></div><div><dt>seguidores</dt><dd>'+k(c.s)+'</dd></div></dl><button data-u="'+c.u+'" aria-pressed="'+s+'">'+(s?'✓ Na sua lista':'Quero este creator')+'</button></div></article>'}).join('')||'<p class="mut">Ninguém com esse filtro. Tente outro formato.</p>';$('#mais').hidden=L.length<=lim};
+ G.onclick=function(e){var b=e.target.closest('button[data-u]');if(!b)return;var i=sel.indexOf(b.dataset.u);i<0?sel.push(b.dataset.u):sel.splice(i,1);b.setAttribute('aria-pressed',i<0);b.textContent=i<0?'✓ Na sua lista':'Quero este creator';pinta()};
+ $$('.ferr .chip').forEach(function(b){b.onclick=function(){cat=b.dataset.c;lim=12;$$('.ferr .chip').forEach(function(z){z.setAttribute('aria-pressed',z===b)});des()}});$('#ord').onchange=function(){ord=this.value;des()};$('#bus').oninput=function(){q=this.value.toLowerCase().replace('@','');des()};$('#mais').onclick=function(){lim=999;des()};des()}
+var RK=$('#rank');if(RK&&C.length){var T=C.slice().sort(function(a,b){return b.p-a.p}).slice(0,5),cs=['#F000A8','#792BFF','#087BFF','#00D9E8','#F000A8'];RK.innerHTML=T.map(function(c,i){return '<a class="rk" style="--n:'+cs[i]+'" href="https://www.tiktok.com/@'+c.u+'" target="_blank" rel="noopener"><span class="f" style="'+foto(c.i)+'"></span><span><b>'+c.n+'</b><br><span class="mut">@'+c.u+'</span></span><span class="bar"><i style="width:'+c.p/T[0].p*100+'%"></i></span><strong>'+k(c.p)+'</strong></a>'}).join('')}
+})();
