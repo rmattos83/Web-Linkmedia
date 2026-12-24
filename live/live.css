@@ -134,3 +134,6 @@ h1 .neon,h2 .neon{text-shadow:none;filter:drop-shadow(0 0 3px #ffffff66) drop-sh
 @media(max-width:1000px){.fg>div:first-child{grid-column:1/-1}}
 @media(max-width:620px){.cr button{font-size:13.5px;padding:0 6px}}
 .nav.ab{background:#050509}@media(max-width:1000px){.nav.ab .mb{position:absolute;top:16px;right:20px}}
+
+.art{padding-bottom:50px}.art h1{font-size:clamp(42px,6vw,88px)}.tx{padding:clamp(34px,4vw,56px) 0}.tx h2{font-size:clamp(28px,3vw,42px)}.corpo{font-size:18px;color:#D5DAE8;max-width:68ch}.corpo p+p,.corpo ul+p,.corpo ol+p,.corpo p+ul{margin-top:16px}.corpo ul,.corpo ol{padding-left:24px;display:grid;gap:10px}.corpo li::marker{color:var(--ci);font-weight:700}.corpo b{color:#fff}.corpo a{color:var(--ci)}
+.guia li{grid-template-columns:1fr}.guia a{font:800 clamp(22px,2.4vw,30px)/1.15 Manrope,Inter,sans-serif;letter-spacing:-.03em;text-decoration:none}.guia a:hover{text-shadow:0 0 18px var(--ci)}

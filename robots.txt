@@ -1,28 +1,25 @@
+# linkmedia.com.br
+# Buscadores: acesso liberado a todo o site.
 User-agent: *
 Allow: /
 
-User-agent: Googlebot
-Allow: /
-
-User-agent: Bingbot
-Allow: /
-
+# Assistentes e buscadores de IA: liberados, para o site poder ser citado nas respostas.
 User-agent: GPTBot
-Allow: /
-
-User-agent: Claude-Web
-Allow: /
-
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: ClaudeBot
+User-agent: Claude-SearchBot
+User-agent: Claude-User
 User-agent: PerplexityBot
-Allow: /
-
+User-agent: Perplexity-User
 User-agent: Google-Extended
-Allow: /
-
-User-agent: anthropic-ai
-Allow: /
-
+User-agent: Applebot
+User-agent: Applebot-Extended
+User-agent: Amazonbot
+User-agent: meta-externalagent
+User-agent: CCBot
 User-agent: cohere-ai
 Allow: /
 
 Sitemap: https://linkmedia.com.br/sitemap.xml
+Sitemap: https://linkmedia.com.br/live/sitemap.xml

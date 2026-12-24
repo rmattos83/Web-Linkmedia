@@ -1,35 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
-        xmlns:xhtml="http://www.w3.org/1999/xhtml">
-  <url>
-    <loc>https://linkmedia.com.br/live/</loc>
-    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://linkmedia.com.br/live/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://linkmedia.com.br/live/es/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://linkmedia.com.br/live/"/>
-    <changefreq>weekly</changefreq>
-    <priority>1.0</priority>
-  </url>
-  <url>
-    <loc>https://linkmedia.com.br/live/es/</loc>
-    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://linkmedia.com.br/live/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://linkmedia.com.br/live/es/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://linkmedia.com.br/live/"/>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://linkmedia.com.br/live/creators.html</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://linkmedia.com.br/live/marcas.html</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://linkmedia.com.br/live/privacidade.html</loc>
-    <changefreq>yearly</changefreq>
-    <priority>0.3</priority>
-  </url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url><loc>https://linkmedia.com.br/live/</loc><lastmod>2026-12-24</lastmod><xhtml:link rel="alternate" hreflang="pt-BR" href="https://linkmedia.com.br/live/"/><xhtml:link rel="alternate" hreflang="es" href="https://linkmedia.com.br/live/es/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://linkmedia.com.br/live/"/></url>
+  <url><loc>https://linkmedia.com.br/live/agencia-tiktok-live.html</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://linkmedia.com.br/live/como-fazer-live-no-tiktok.html</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://linkmedia.com.br/live/creators.html</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://linkmedia.com.br/live/marcas.html</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://linkmedia.com.br/live/es/</loc><lastmod>2026-12-24</lastmod><xhtml:link rel="alternate" hreflang="pt-BR" href="https://linkmedia.com.br/live/"/><xhtml:link rel="alternate" hreflang="es" href="https://linkmedia.com.br/live/es/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://linkmedia.com.br/live/"/></url>
+  <url><loc>https://linkmedia.com.br/live/privacidade.html</loc><lastmod>2026-12-24</lastmod></url>
 </urlset>

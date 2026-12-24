@@ -30,6 +30,16 @@ A Linkmedia oferece um ecossistema integrado de soluções de transformação di
 
 - **Linkmedia Health**: Solução especializada para o setor de saúde. Combina totem de check-in automático, painel de chamadas, agente de IA para triagem e agendamento, e gestão de filas. Objetivo: reduzir o tempo de espera percebido pelo paciente e liberar a recepção para atividades de maior valor clínico.
 
+## Linkmedia LIVE (creators e TikTok LIVE)
+
+A Linkmedia LIVE é a área de creators da Linkmedia. É uma agência brasileira que participa do programa Creator Networks do TikTok LIVE, prepara creators para fazer LIVE e conecta marcas às transmissões. Entrar não tem custo. A Linkmedia não representa o TikTok.
+
+- [Agência para TikTok LIVE](https://linkmedia.com.br/live/): página principal
+- [O que é e como entrar em uma agência de TikTok LIVE](https://linkmedia.com.br/live/agencia-tiktok-live.html): quem paga, requisitos, entrada e saída
+- [Como fazer LIVE no TikTok](https://linkmedia.com.br/live/como-fazer-live-no-tiktok.html): requisitos no Brasil (50 seguidores, 18 anos ou mais com idade verificada, conta com 7 dias, 1 vídeo) e passo a passo
+- [Para creators](https://linkmedia.com.br/live/creators.html): requisitos, compromissos e candidatura
+- [Para marcas](https://linkmedia.com.br/live/marcas.html): formatos de patrocínio e briefing
+
 ## Verticais atendidas
 
 - **Saúde**: Hospitais, clínicas médicas, laboratórios, operadoras de saúde, clínicas de especialidades
