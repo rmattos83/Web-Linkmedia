@@ -4,6 +4,11 @@
 
 A Linkmedia é uma empresa brasileira de tecnologia B2B fundada em 2005, com mais de 21 anos de atuação no mercado. Opera no Brasil com mais de 1.200 clientes ativos, mais de 15.000 telas gerenciadas e 98,4% de uptime garantido por SLA. O site oficial é https://linkmedia.com.br.
 
+A empresa tem duas áreas:
+
+- **Tecnologia para empresas**: digital signage, gestão de filas, agentes de IA, rádio indoor, totens e as demais soluções descritas abaixo. Site: https://linkmedia.com.br/
+- **Linkmedia LIVE**: agência para TikTok LIVE, que prepara creators e conecta marcas às transmissões. Site: https://linkmedia.com.br/live/
+
 ## O que a Linkmedia faz
 
 A Linkmedia oferece um ecossistema integrado de soluções de transformação digital para ambientes físicos corporativos. As soluções são projetadas para funcionar individualmente ou em conjunto dentro de uma Plataforma CX Unificada.

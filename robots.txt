@@ -1,4 +1,4 @@
-# linkmedia.com.br
+# linkmedia.com.br: tecnologia para empresas (/) e agência para TikTok LIVE (/live/)
 # Buscadores: acesso liberado a todo o site.
 User-agent: *
 Allow: /
@@ -21,5 +21,7 @@ User-agent: CCBot
 User-agent: cohere-ai
 Allow: /
 
+# Tecnologia
 Sitemap: https://linkmedia.com.br/sitemap.xml
+# Agência
 Sitemap: https://linkmedia.com.br/live/sitemap.xml
